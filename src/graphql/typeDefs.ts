@@ -1,0 +1,10 @@
+export const typeDefs = /* GraphQL */ `
+  type User {
+    id: ID!
+    name: String!
+  }
+
+  type Query {
+    user(id: ID!): User
+  }
+`;
